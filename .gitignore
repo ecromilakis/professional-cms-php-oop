@@ -1,0 +1,27 @@
+# Configuracion local
+config/app.local.php
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Archivos temporales
+tmp/
+temp/
+
+# IDE
+.vscode/
+.idea/
+
+# Dependencias
+vendor/
+
+# Node
+node_modules/
+
+# Subidas de imagenes
+public/uploads/*
+!public/uploads/.gitkeep
